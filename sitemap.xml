@@ -2,11 +2,15 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
     <url>
         <loc>https://iplaytv.shop/</loc>
-        <lastmod>2026-10-10</lastmod>
+        <lastmod>2026-12-08</lastmod>
     </url>
     <url>
         <loc>https://iplaytv.shop/guides.html</loc>
         <lastmod>2026-09-12</lastmod>
+    </url>
+    <url>
+        <loc>https://iplaytv.shop/about.html</loc>
+        <lastmod>2026-12-08</lastmod>
     </url>
     <url>
         <loc>https://iplaytv.shop/setup-iptv-samsung-tizen-lg-webos.html</loc>

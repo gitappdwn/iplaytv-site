@@ -1,7 +1,7 @@
 {
   "name": "IPLAYTV",
   "short_name": "IPLAYTV",
-  "description": "Start your free trial of IPLAYTV today – premium 4K IPTV, 55,000+ live channels, live sports and VOD. No contracts, zero buffering.",
+  "description": "European football, national TV and movies in 4K and 8K. Try the free trial, pick a plan, and stream your way. Watch on Smart TV, Firestick, PC or mobile.",
   "start_url": "/",
   "display": "standalone",
   "background_color": "#08080a",
